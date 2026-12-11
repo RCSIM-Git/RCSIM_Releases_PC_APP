@@ -6,6 +6,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [v1.4.13] - 2026-11-20
+
+### 🚀 Aktualizacja wersji systemowej (v1.4.13)
+
+- Podniesiono wersję oprogramowania do 1.4.13 w GCS (PC), RPi Embedded i manifestach wydań.
+- Zapewniono pełną zgodność telemetrii, weryfikację pakowania SciPy FFT oraz spójność licencyjną.
+
 ## [v1.4.12] - 2026-10-19
 
 ### 🎮 Poprawka Pakowania Zależności FFB (PySDL2 & SDL2 DLL)

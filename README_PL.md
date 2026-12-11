@@ -19,8 +19,8 @@ Pełny wykaz wszystkich aktualizacji, zmian technicznych, optymalizacji i napraw
 
 | Parametr | Wartość |
 |---|---|
-| **Aktualna Wersja** | **v1.4.12** |
-| **Data Wydania** | 2026-10-19 |
+| **Aktualna Wersja** | **v1.4.13** |
+| **Data Wydania** | 2026-11-20 |
 | **Steam App ID** | `5383000` |
 | **Strona Sklepu Steam** | [RCSIM na Steam](https://store.steampowered.com/app/5383000/) |
 | **Oficjalna Strona WWW** | [https://rcsim.org](https://rcsim.org) |
@@ -29,11 +29,13 @@ Dodaj aplikację do listy życzeń lub zakup na platformie Steam. Steam odpowiad
 
 ---
 
-## 🌟 Najważniejsze Nowości w v1.4.12
+## 🌟 Najważniejsze Nowości w v1.4.13
 
-- **🎮 Pakowanie Zależności FFB (PySDL2 & SDL2 DLL):**
-  - Dołączono biblioteki wykonawcze `sdl2` oraz `sdl2dll` bezpośrednio do dystrybucji wraz z jawną zależnością `PySDL2==0.9.17`.
-  - Wprowadzono asercję gwarantującą niezawodne działanie Force Feedbacku na kierownicach z napędem bezpośrednim (Direct Drive).
+- **🚀 Synchronizacja Wersji Systemowej (v1.4.13):**
+  - Ujednolicenie numeracji wersji w całej strukturze RCSIM: stacja bazowa GCS (PC), moduł pokładowy Raspberry Pi Embedded oraz rejestry wydań.
+  - Zabezpieczenie procesów budowania i pakowania dla dystrybucji Steam.
+- **🎮 Obsługa Force Feedback (FFB) dla Baz Direct Drive:**
+  - Pełne wsparcie sprzętowego Force Feedbacku dzięki integracji biblioteki PySDL2 i dołączeniu wymaganych bibliotek DLL.
 - **🧭 Profile Urządzeń IMU i Integracja z Kontrolerami Lotu MSP:**
   - Wdrożono konfigurowalne profile czujników IMU, bezpośrednie odpytywanie kontrolerów lotu MSP (Betaflight/INAV) oraz zoptymalizowano renderowanie minimapy FPV i wirtualnych bramek.
 - **⚡ Wydajność i Bezpieczeństwo:**

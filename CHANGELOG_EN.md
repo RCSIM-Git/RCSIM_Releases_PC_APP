@@ -6,6 +6,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [v1.4.13] - 2026-11-20
+
+### 🚀 System Version Bump (v1.4.13)
+
+- Bumped software version to 1.4.13 across GCS (PC), RPi Embedded, and release manifests.
+- Maintained telemetry handshake compatibility, verified SciPy FFT packaging, and synced third-party license documentation.
+
 ## [v1.4.12] - 2026-10-19
 
 ### 🎮 FFB Dependency Packaging Fix (PySDL2 & SDL2 DLL)

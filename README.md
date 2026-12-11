@@ -19,8 +19,8 @@ Detailed records of all software updates, technical improvements, optimizations,
 
 | Parameter | Value |
 |---|---|
-| **Current Version** | **v1.4.12** |
-| **Release Date** | 2026-10-19 |
+| **Current Version** | **v1.4.13** |
+| **Release Date** | 2026-11-20 |
 | **Steam App ID** | `5383000` |
 | **Steam Store Page** | [RCSIM on Steam](https://store.steampowered.com/app/5383000/) |
 | **Official Website** | [https://rcsim.org](https://rcsim.org) |
@@ -29,11 +29,13 @@ Wishlist or purchase the application on Steam. Steam handles verified installati
 
 ---
 
-## 🌟 Highlights in v1.4.12
+## 🌟 Highlights in v1.4.13
 
-- **🎮 Force Feedback (FFB) Dependency Integration (PySDL2 & SDL2 DLL):**
-  - Bundled `sdl2` and `sdl2dll` binary runtimes into the distribution executable with explicit dependency on `PySDL2==0.9.17`.
-  - Added build assertions guaranteeing seamless Force Feedback operation across Direct Drive steering wheel bases.
+- **🚀 System Version Synchronization (v1.4.13):**
+  - Unified application version across GCS Ground Station, RPi Embedded platform, and release catalogs.
+  - Hardened build and packaging processes for Steam distribution.
+- **🎮 Force Feedback (FFB) & Direct Drive Wheelbases:**
+  - Full hardware Force Feedback support through native PySDL2 and bundled runtime binaries.
 - **🧭 IMU Device Profiles & MSP Flight Controller Integration:**
   - Implemented configurable IMU sensor profiles, native MSP polling for Betaflight/INAV flight controllers, and optimized FPV minimap rendering with virtual track gates.
 - **⚡ Performance & Stability:**
